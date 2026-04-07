@@ -1,0 +1,25 @@
+# Data and cache — never commit these
+data/
+cache/
+outputs/
+
+# Environment variables and secrets
+.env
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials and keys
+*.key
+*.pem
+
+# Mac system files
+.DS_Store
